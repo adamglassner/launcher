@@ -4,6 +4,14 @@ All notable changes to Ironite Launcher are recorded here.
 Versions follow Semantic Versioning (MAJOR.MINOR.PATCH): MAJOR for big overhauls,
 MINOR for new games and features, PATCH for fixes.
 
+## [3.6.0] - 2026-12-27
+
+### Added
+- Frosted Lane Finds is now available to install from Hidden Object Games: a winter mystery for grown-ups with eight realistic 3D-rendered scenes, a full story and eight tough puzzles. It downloads and updates from its own GitHub repository like the other games, has 12 achievements on the Achievements page, and can appear in the featured carousel.
+
+### Fixed
+- Uninstalling the launcher now also closes Frosted Lane Finds if it's running, like the other games.
+
 ## [3.5.0] - 2026-11-11
 
 ### Added
