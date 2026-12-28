@@ -1,0 +1,10 @@
+2026-12-28 20:15:07 [INFO] ironite achievements broken: 'n' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2.
+2026-12-28 20:15:09 [INFO] friends: /rest/v1/rpc/username_available: No such host is known. (uejyssvtwcrsuuntdjlf.supabase.co:443)
+2026-12-28 20:15:18 [INFO] using the published game catalog
+2026-12-28 20:15:24 [INFO] installed klondike 2.2.0 (zip) in D:\a\_temp\tour\data\local\Games\Klondike\2.2.0
+2026-12-28 20:16:25 [INFO] starting klondike: D:\a\_temp\tour\data\local\Games\Klondike\2.2.0\Klondike.exe
+2026-12-28 20:16:37 [INFO] klondike closed after 00:00:11
+2026-12-28 20:16:56 [INFO] friends: registered
+2026-12-28 20:16:56 [INFO] friends: signed in as AdamG
+2026-12-28 20:16:56 [INFO] friends: shared 6 games
+2026-12-28 20:17:00 [INFO] friends: signed out
