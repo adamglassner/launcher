@@ -18,6 +18,7 @@ public partial class MainWindow
 
     private static readonly Featured[] FeaturedGames =
     {
+        new("midnightlane", "NEW · HIDDEN OBJECT", "MIDNIGHT LANE FINDS", "A NEW YEAR'S MYSTERY"),
         new("frostedlane", "NEW · HIDDEN OBJECT", "FROSTED LANE FINDS", "A WINTER MYSTERY"),
         new("klondike", "FEATURED · CARD GAMES", "KLONDIKE", "GOLD RUSH SOLITAIRE"),
         new("rewindlife", "FREE DEMO · SIMULATION", "REWIND LIFE", "MAPLE GROVE, 1986"),

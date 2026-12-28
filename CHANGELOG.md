@@ -4,6 +4,11 @@ All notable changes to Ironite Launcher are recorded here.
 Versions follow Semantic Versioning (MAJOR.MINOR.PATCH): MAJOR for big overhauls,
 MINOR for new games and features, PATCH for fixes.
 
+## [3.7.0] - 2026-12-28
+
+### Added
+- Midnight Lane Finds is now available to install from Hidden Object Games: a New Year's mystery with eight realistic 3D-rendered scenes, a full story, more than 100 new objects to find and eight new kinds of puzzle. It downloads and updates from its own GitHub repository like the other games, has 12 achievements on the Achievements page, and can appear in the featured carousel. The uninstaller closes it if it's running, like the other games.
+
 ## [3.6.0] - 2026-12-27
 
 ### Added
